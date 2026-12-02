@@ -1,47 +1,65 @@
 # Eason
 
-[中文](README.md) · [English](README.en.md) · [Visual home ↗](https://anhao1314.github.io)
+**AI Developer · Independent Researcher**
 
-Independent researcher. One question: **how the conclusions of complex systems stop masquerading as the present.** Research hypothesis: [life-finds-a-way](https://github.com/Anhao1314/life-finds-a-way).
+[中文](README.md) · [Personal website ↗](https://anhao1314.github.io) · [All projects ↗](https://github.com/Anhao1314?tab=repositories)
 
-<div align="center"><p><samp>People define the problems worth solving<br>AI explores the paths<br>Real evidence decides what survives</samp></p></div>
+> Life finds a way.
 
-🔭 **Observation window** 2026-08-01 → now
+I am interested in how intelligence learns, acts, and evolves under uncertainty. My work explores agent systems, embodied intelligence, and how to make intelligent systems and research claims inspectable.
 
-![The observation board: today's moon and the claim-ledger window. The phase is computed from the real date, redrawn daily by Actions](assets/moon.svg)
+Beyond technology, I enjoy history, travel, and the stories of different civilizations. Research and travel are both ways of understanding the world.
 
-**✅ has never applied to a single row.** Legend: ✅ replicated · 🟡 evidenced, small n · ⚪ unproven · ❌ refuted, archived · ⚡️ disputed — every mark on this page aligns with facts, not moods.
+---
 
-## Claim ledger
+## Research & Building
 
-- 🟡 **[ClaimLedger](https://github.com/Anhao1314/ClaimLedger)** — stale conclusions never pass as present: claim + status + provenance; conflicts require explicit supersession or dispute; `--at` rebuilds any instant · 24 synthetic queries, stale hits 54%→0 · 2026-10-18
-- ⚪ **[FCode](https://github.com/Anhao1314/FCode)** — the model only proposes; events land on a hash chain · experiment · 2026-10-10
-- ❌ **[lastgreen](https://github.com/Anhao1314/lastgreen)** — "done" requires last-green evidence · v0.1 pilot 0 wins, 9 ties, 1 loss, unproven · 2026-10-20
-- 🟡 **[go2w-locomotion](https://github.com/Anhao1314/go2w-locomotion)** — joint-level RL transfers to hardware · Isaac Lab, three seeds passed; sim2real not started · 2026-10-27
-- ⚪ **[g1-jev-swarm-lab](https://github.com/Anhao1314/g1-jev-swarm-lab)** — supports long-horizon missions · still a goal, not a result · 2026-10-06
-- 🟡 **[RL-Sentinel](https://github.com/Anhao1314/RL-Sentinel)** — training failures stay re-checkable · tool usable, rule misses recorded · 2026-08-17
-- 🟡 **[flowcredit](https://github.com/Anhao1314/flowcredit)** — risk conclusions calibratable · deterministic rules carry, PD & EL null · 2026-09-07
-- ❌ **[flowcredit-research](https://github.com/Anhao1314/flowcredit-research)** — claims stay traceable · blind test failed, archived · 2026-10-15
+**01 / Agent Systems** — Autonomous execution, memory governance, research, and verification.  
+**02 / Embodied Intelligence** — Hierarchical decisions, locomotion, and mission execution.  
+**03 / AI & Economics** — Evidence-driven risk research and economic reasoning.
 
-## Failed tests
+## Selected Projects
 
-> Failure is evidence: results that don't reproduce, don't pass or lack evidence stay archived as they are.
+### Agent Systems
 
-- **lastgreen v0.1**　0 wins, 9 ties, 1 loss in 10 pairs → unproven; the 12-run v0.2 ablation has not run;
-- **flowcredit-research**　blind test failed → archived;
-- **go2w / g1**　all results in simulation, no domain randomization or hardware validation — simulation is not hardware reliability.
+| Project | Research question |
+| :--- | :--- |
+| [ClaimLedger](https://github.com/Anhao1314/ClaimLedger) | How can agents handle stale memory, contradictions, and unreviewed writes? |
+| [FCode / FixAccept](https://github.com/Anhao1314/defect-fix-acceptance-agent) | How can an agent runtime recover, be audited, and verify delivery at the host level? |
+| [Evidence Deep Research](https://github.com/Anhao1314/evidence-deep-research) | How can parallel research trace its conclusions back to inspectable sources and evidence? |
 
-## Now
+### Embodied Intelligence
 
-- **Working**　ClaimLedger v2 dispute closure, bitemporal claims and dependency backtracking on main, unreleased;
-- **Not yet**　sim2real validation for go2w; long-horizon g1 missions;
-- **Habit**　small tools and creative coding keep the trial-and-error instinct — never in formal repos;
-- **Handoff**　to me, 30 days out: trust only rows with a date and a source; the rest is a draft.
+| Project | Research question |
+| :--- | :--- |
+| [Go2W Locomotion](https://github.com/Anhao1314/go2w-locomotion) | Where do the gains of hierarchical reinforcement learning come from, and do they transfer across simulators? |
+| [G1 Mission Runtime](https://github.com/Anhao1314/g1-mission-runtime) | How can mission plans, robot skills, strict evaluation, and execution evidence be connected? |
 
-## Verify
+### AI & Economics
 
-The observation board is redrawn daily by Actions via [generate_moon.py](scripts/generate_moon.py), its phase computed from the real date; [test_profile.py](tests/test_profile.py) asserts structure and presence — the checker verifies structure, not truth, and **the truth of a conclusion lives in the links.**
+| Project | Research question |
+| :--- | :--- |
+| [FlowCredit](https://github.com/Anhao1314/flowcredit) | How can risk judgments and quantitative research be grounded in traceable evidence and deterministic computation? |
 
-Personal research systems, not production. Claims without a ledger entry stay off this page. The moon phase is real — **everything else on this page is held to the same standard.**
+<details>
+<summary>More experiments and tools</summary>
 
-<div align="right"><p><samp><strong>Life finds a way</strong><br>LIFE FINDS A WAY</samp></p></div>
+- [Personal AI Company OS](https://github.com/Anhao1314/EvidenceRun-Durable-Research-Agent) · A prototype for persistent Work and AI workforce collaboration.
+- [RL Sentinel](https://github.com/Anhao1314/RL-Sentinel) · Point-in-time replay and reliability research for reinforcement learning.
+- [lastgreen](https://github.com/Anhao1314/lastgreen) · Verification and completion evidence for coding agents.
+
+</details>
+
+These are research directions and project entry points, not claims of fully validated capabilities. See each repository for experimental scope, results, and limitations.
+
+## What I Believe
+
+People define the problems worth solving. AI explores the paths. Real evidence decides what survives.
+
+I care more about whether an idea survives an experiment than how complex a system looks. Failure, a change of direction, and evidence that overturns my own judgment all belong in the process.
+
+[Life Finds a Way: my research philosophy and practice →](https://github.com/Anhao1314/life-finds-a-way)
+
+---
+
+<sub>Open research notes: [Historical claim ledger and negative results](https://github.com/Anhao1314/Anhao1314/blob/0136cee28cb6978315e4f296aa80d35f12274ed1/README.en.md) · [Moon observation board](assets/moon.svg)</sub>
