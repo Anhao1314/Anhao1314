@@ -4,66 +4,74 @@
 
 **Model Research · Agent Systems**
 
+*Learning · Reasoning · Acting · Evolving*
+
+I want to understand intelligence, not merely use it.
+
 [中文](README.md)
 
-**I want to understand intelligence, not merely use it.**
-
 </div>
-
-My interests center on two connected questions: how models develop the ability to learn and reason, and how agents turn those capabilities into sustained action in real environments.
 
 ---
 
 ## 🧠 01 / Models
 
-- Model architecture, representations, and learning mechanisms
-- Inference, context, and computational efficiency
-- Training, post-training, and capability evaluation
+**Where do capabilities come from, and how do they change?**
 
-I want to understand where capabilities come from, which limitations belong to the model itself, and which arise from its environment.
+| Research focus | Questions I explore |
+| :--- | :--- |
+| Architecture & Learning | Model structure, representations, training and post-training |
+| Reasoning & Inference | Reasoning mechanisms, context and computational efficiency |
+| Evaluation & Adaptation | Capability boundaries, generalization, continual learning and forgetting |
 
----
+I want to distinguish the capabilities of a model itself from those that emerge through its interaction with an environment.
 
 ## 🤖 02 / Agents
 
-- Agent runtimes, tool use, and long-horizon tasks
-- Memory, planning, feedback, and continual learning
-- Execution verification, failure recovery, and system evaluation
+**How can model intelligence become reliable action?**
 
-What matters to me is not how many tools an agent can call, but whether it can discover problems, adapt its actions under uncertainty, and accumulate validated experience.
+| Research focus | Questions I explore |
+| :--- | :--- |
+| Harness & Runtime | Agent loops, tool use, permissions and long-horizon execution |
+| Memory & Planning | Memory governance, planning and feedback-driven adaptation |
+| Verification & Recovery | Independent evaluation, repair and state recovery |
+
+What matters is whether a system can solve previously unsolved tasks at a reasonable cost, not how many tools or agents it contains.
 
 ---
 
 ## 🧭 Research Philosophy
 
-### 🎯 Define the problem, not the answer
+*Open paths. Bounded autonomy. Evidence before belief.*
 
-I used to choose a technical path first and ask AI to prove that it worked. But implementing a solution is not the same as solving the original problem.
+### 🎯 Mission over method
 
-People define worthwhile destinations, resources, and boundaries. AI explores possible paths. The real world provides feedback. Fidelity to the goal matters more than obedience to an untested approach.
+Define problems, not predetermined answers. A technical path is a hypothesis to test, not the purpose of inquiry. Exploration remains within explicit authority and resource boundaries.
 
-### 🔄 Progress requires a selection mechanism
+### 🔄 Intelligence through selection
 
-**Variation → Selection → Retention**
+**Variation → Selection → Retention → Revalidation**
 
-Explore alternatives, select through experiments and feedback, and retain changes that genuinely work.
+Task completion is not capability growth. Cumulative improvement must withstand unseen tasks, regression checks and changing environments.
 
-Without reliable selection, apparent self-evolution may amount to nothing more than additional code, computation, and complexity. This is a research hypothesis I want to investigate, not a claim that AI already possesses autonomous evolutionary capabilities.
+| Loop | Question |
+| :--- | :--- |
+| Action | How do we solve the current problem? |
+| Evolution | How do we accumulate transferable capabilities? |
+| Governance | How do we keep progress trustworthy and controllable? |
 
-### 🔬 Let evidence decide what survives
+### 🔬 Evidence over complexity
 
-I would rather falsify my own hypothesis with a small experiment than build a large system to defend my intuition.
+I aim to revise judgments with evidence. Prefer small discriminating experiments; retain counterexamples and uncertainty. If a simpler approach works better, choose it. Models may propose improvements, but cannot certify their own progress.
 
-I aim to revise judgments with evidence. Failure, uncertainty, and stopping are valid outcomes. Methods may change; evidence must not be rewritten to defend them. Models can propose improvements, but they cannot certify their own progress.
-
-What matters is whether the capability frontier changes: can the system accomplish previously impossible tasks, act more reliably, or achieve the same results at a lower cost?
+> Humans define worthwhile problems. AI explores possible paths. Reality provides feedback. Evidence constrains judgment; humans retain decision authority.
 
 ---
-
-> People define the problems worth solving. AI explores the paths. Real evidence decides what survives.
 
 <div align="center">
 
 **🌱 Life finds a way.**
+
+*Let evidence decide what survives.*
 
 </div>
