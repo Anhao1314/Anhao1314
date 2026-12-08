@@ -2,6 +2,7 @@
 from pathlib import Path
 import re
 import unittest
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 README = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -12,7 +13,7 @@ GENERATOR = (ROOT / "scripts" / "generate_moon.py").read_text(encoding="utf-8")
 
 class TestStructure(unittest.TestCase):
     def test_section_order(self):
-        sections = ("## 01 / Models", "## 02 / Agents", "## Research Philosophy")
+        sections = ("## 🧠 01 / Models", "## 🤖 02 / Agents", "## 🧭 Research Philosophy")
         for text in (README, README_EN):
             self.assertEqual(re.findall(r"^## .+$", text, re.M), list(sections))
             self.assertIn("Model Research · Agent Systems", text)
@@ -30,11 +31,24 @@ class TestStructure(unittest.TestCase):
         self.assertIn("用证据修正判断", README)
         self.assertIn("revise judgments with evidence", README_EN)
 
-    def test_text_first(self):
+    def test_local_theme_assets(self):
+        expected = {
+            f"assets/profile-{kind}-{theme}.svg"
+            for kind in ("hero", "loop") for theme in ("light", "dark")
+        }
         for text in (README, README_EN):
-            self.assertLessEqual(len(text.encode("utf-8")), 4096)
+            self.assertLessEqual(len(text.encode("utf-8")), 8192)
             self.assertNotIn("![", text)
-            self.assertNotIn("<img", text)
+            self.assertEqual(set(re.findall(r'(?:src|srcset)="([^"]+)"', text)), expected)
+            self.assertEqual(text.count("<picture>"), 2)
+            self.assertEqual(text.count("</picture>"), 2)
+        for path in expected:
+            root = ET.parse(ROOT / path).getroot()
+            self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
+            for elem in root.iter():
+                self.assertNotIn(elem.tag.rsplit("}", 1)[-1], {"script", "foreignObject"})
+                self.assertFalse(any(key.lower().startswith("on") for key in elem.attrib))
+                self.assertFalse(any("href" in key for key in elem.attrib))
 
 
 class TestMoonBoard(unittest.TestCase):
