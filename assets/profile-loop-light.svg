@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img" aria-labelledby="title desc">
-<title id="title">Variation, Selection, Retention</title><desc id="desc">Three stages of a research loop: explore alternatives, test through evidence, retain validated improvements, then repeat.</desc>
-<rect x="1" y="1" width="1198" height="213" rx="19" fill="#f6f7f4" stroke="#c8d2ca"/>
-<g font-family="Arial,Helvetica,sans-serif">
-<g fill="#ffffff" stroke="#c8d2ca"><rect x="28" y="26" width="352" height="120" rx="12"/><rect x="424" y="26" width="352" height="120" rx="12"/><rect x="820" y="26" width="352" height="120" rx="12"/></g>
-<text x="50" y="61" font-size="15" font-weight="600" letter-spacing="2" fill="#386b57">01</text><text x="50" y="94" font-size="30" font-weight="700" fill="#242b29">Variation</text><text x="50" y="123" font-size="17" fill="#53635d">Explore alternatives</text><text x="446" y="61" font-size="15" font-weight="600" letter-spacing="2" fill="#386b57">02</text><text x="446" y="94" font-size="30" font-weight="700" fill="#242b29">Selection</text><text x="446" y="123" font-size="17" fill="#53635d">Test against evidence</text><text x="842" y="61" font-size="15" font-weight="600" letter-spacing="2" fill="#386b57">03</text><text x="842" y="94" font-size="30" font-weight="700" fill="#242b29">Retention</text><text x="842" y="123" font-size="17" fill="#53635d">Keep validated changes</text>
-<g stroke="#386b57" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M388 86H416m-7 -7 7 7 -7 7M784 86H812m-7 -7 7 7 -7 7"/><path d="M996 152V177H204V152m-7 7 7-7 7 7" opacity=".7"/></g>
-<rect x="504" y="166" width="192" height="22" rx="11" fill="#f6f7f4"/><text x="600" y="182" text-anchor="middle" font-size="14" font-weight="600" letter-spacing="2" fill="#386b57">FEEDBACK LOOP</text>
-</g></svg>

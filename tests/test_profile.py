@@ -2,7 +2,6 @@
 from pathlib import Path
 import re
 import unittest
-import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 README = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -31,24 +30,15 @@ class TestStructure(unittest.TestCase):
         self.assertIn("用证据修正判断", README)
         self.assertIn("revise judgments with evidence", README_EN)
 
-    def test_local_theme_assets(self):
-        expected = {
-            f"assets/profile-{kind}-{theme}.svg"
-            for kind in ("hero", "loop") for theme in ("light", "dark")
-        }
+    def test_text_and_emoji_only(self):
         for text in (README, README_EN):
-            self.assertLessEqual(len(text.encode("utf-8")), 8192)
+            self.assertLessEqual(len(text.encode("utf-8")), 4096)
             self.assertNotIn("![", text)
-            self.assertEqual(set(re.findall(r'(?:src|srcset)="([^"]+)"', text)), expected)
-            self.assertEqual(text.count("<picture>"), 2)
-            self.assertEqual(text.count("</picture>"), 2)
-        for path in expected:
-            root = ET.parse(ROOT / path).getroot()
-            self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
-            for elem in root.iter():
-                self.assertNotIn(elem.tag.rsplit("}", 1)[-1], {"script", "foreignObject"})
-                self.assertFalse(any(key.lower().startswith("on") for key in elem.attrib))
-                self.assertFalse(any("href" in key for key in elem.attrib))
+            self.assertNotIn("<img", text)
+            self.assertNotIn("<picture", text)
+            self.assertNotIn(".svg", text)
+            for mark in ("🧠", "🤖", "🧭", "🎯", "🔄", "🔬", "🌱"):
+                self.assertIn(mark, text)
 
 
 class TestMoonBoard(unittest.TestCase):
