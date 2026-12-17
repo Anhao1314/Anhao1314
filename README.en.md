@@ -1,72 +1,35 @@
-<div align="center">
+<img src="assets/observatory.svg" width="100%" alt="Eason · Models &amp; Agents, a radio telescope in the mountains at dawn">
 
-# Eason
+**Hi, I’m Eason.** I study how language models use tools and memory, and how we can tell when an agent has actually finished a job. [中文](README.md)
 
-**Model Research · Agent Systems · Reliable Intelligence**
+In a [smolagents experiment](https://github.com/huggingface/smolagents/issues/3014#issuecomment-7707833048), I deliberately typed `revenu`. The executor silently picked `revenues` and the program ran to completion. I expected total revenue of **79.96**. I got **`[1.0, 2.0, 3.0]`**.
 
-I want to understand intelligence, not merely use it.
+The fallback helped in four of my five test cases. The fifth got me thinking. **Who catches an error that looks like success?**
 
-[中文](README.md) · [Projects](#-selected-work) · [Open Source](#-open-source) · [Activity](https://github.com/Anhao1314?tab=overview)
+## 🔭 Experiments
 
-</div>
+### [FCode](https://github.com/Anhao1314/FCode) · Checking a coding agent’s work
 
----
+I set up two file writes that both reported `succeeded`. One deliberately wrote the wrong value. A separate verifier opened the file, compared its contents with the task requirements and caught `release=wrong`. [Inspect the checks](https://github.com/Anhao1314/FCode/blob/main/flowcredit/artifacts/runtime-benchmark/latest/tasks/model-success-verifier-reject/verifier.json)
 
-## 🧠 Research Focus
+### [ClaimLedger](https://github.com/Anhao1314/ClaimLedger) · How much memory should a model read?
 
-| Models | Agents |
-| :--- | :--- |
-| Architecture, learning and representation | Harnesses, runtimes and action mechanisms |
-| Reasoning, context and computational efficiency | Memory, planning and long-horizon execution |
-| Capability boundaries, generalization and evaluation | Reliability, governance and independent verification |
+On a fixed set of 40 tasks, the model passed 37 with full memory and 35 with a short brief. The average prompt shrank from **764 to 237 tokens**. Which tasks would justify bringing the original records back? [Compare the runs](https://github.com/Anhao1314/ClaimLedger/blob/main/experiments/e2e_002/results.md)
 
-**My central question:** How can execution architectures and interactions with the environment turn model capabilities into more effective, reliable action?
+### [FlowCredit](https://github.com/Anhao1314/flowcredit) · Following compute revenue to cash
 
-## ⚡ Selected Work
+In a synthetic case, billable revenue rose from US$10 to US$18. A US$4 payment came in, but the records didn’t tie it to that revenue. The agent separates price and usage effects, then lists the missing records needed to trace the cash. [Read the sample answer](https://github.com/Anhao1314/flowcredit/blob/main/agent/contracts/finch-research-test-output.example.json)
 
-| Project | Research question |
-| :--- | :--- |
-| **[FCode](https://github.com/Anhao1314/FCode)** | How can model reasoning become recoverable, verifiable work? |
-| **[FlowCredit](https://github.com/Anhao1314/flowcredit)** | How can AI economic research be grounded in traceable evidence and deterministic computation? |
-| **[EvidenceRun](https://github.com/Anhao1314/EvidenceRun)** | How can work persist across processes and executors while preserving human acceptance authority? |
+## 🧵 Open source
 
-These are evolving research and engineering projects, not claims that these questions have been solved.
+**Pydantic AI** · I traced a flaky test to a possible race. An AnyIO worker could post its result while still holding a reference to the session. I reproduced that timing and suggested reusing the worker before garbage collection. The maintainers cited [my analysis](https://github.com/pydantic/pydantic-ai/issues/18340#issuecomment-7777040181) and adopted the test change in [PR #18478](https://github.com/pydantic/pydantic-ai/pull/18478).
 
-## 🌐 Open Source
+## 💭 Open questions
 
-Learning from established projects through source study, real usage and reproducible experiments.
+With the model fixed, how many more tasks can an agent solve if I change only the error feedback from its tools? Does that gain carry over to unseen tasks?
 
-| Project | Current research |
-| :--- | :--- |
-| **[Pydantic AI](https://github.com/pydantic/pydantic-ai)** · [Fork](https://github.com/Anhao1314/pydantic-ai) | Agent runtimes, budgets and termination semantics. Participated in [upstream discussion #16871](https://github.com/pydantic/pydantic-ai/pull/16871#issuecomment-7624675965). |
-| **[Smolagents](https://github.com/huggingface/smolagents)** · [Fork](https://github.com/Anhao1314/smolagents) | CodeAgent vs. ToolCallingAgent, action representation and execution reliability. Local mechanism reconstruction and deterministic comparisons. |
-
-*Research participation is not a claim of merged upstream code.*
-
-## 💭 Research Notes
-
-- **Execution ≠ Completion.** Runtime completion, resource limits and goal attainment are distinct states.
-- **Efficiency ≠ Intelligence.** Fewer model requests do not necessarily mean higher task success.
-- **Tolerance ≠ Correctness.** Can automatic error correction improve resilience without compromising semantic correctness? An open research question.
-
-## 🧭 Research Philosophy
-
-**Open paths. Bounded autonomy. Evidence before belief.**
-
-**Mission over method** — Define problems, not predetermined answers. A technical path is a hypothesis to test; exploration stays within explicit authority and resource boundaries.
-
-**Intelligence through selection** — Variation → Selection → Retention → Revalidation. Task completion is not capability growth. Cumulative improvement must withstand unseen tasks, regression checks and changing environments.
-
-**Evidence over complexity** — Prefer small discriminating experiments, retain counterexamples and uncertainty, and revise judgments with evidence. Models may propose improvements, but cannot certify their own progress.
-
-> Humans define worthwhile problems. AI explores possible paths. Reality provides feedback. Evidence constrains judgment; humans retain decision authority.
+I ask a similar question in [Go2 quadruped simulations](https://github.com/Anhao1314/go2w-locomotion/blob/main/docs/RESULTS.md). When the robot makes a clean turn, how much credit goes to the learned policy and how much to the hand-written controller?
 
 ---
 
-<div align="center">
-
-**🌱 Life finds a way.**
-
-*Let evidence decide what survives.*
-
-</div>
+🌱 *Life finds a way.*

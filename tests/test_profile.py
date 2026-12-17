@@ -11,34 +11,40 @@ GENERATOR = (ROOT / "scripts" / "generate_moon.py").read_text(encoding="utf-8")
 
 
 class TestStructure(unittest.TestCase):
-    def test_section_order(self):
-        sections = ("## 🧠 01 / Models", "## 🤖 02 / Agents", "## 🧭 Research Philosophy")
-        for text in (README, README_EN):
-            self.assertEqual(re.findall(r"^## .+$", text, re.M), list(sections))
-            self.assertIn("Model Research · Agent Systems", text)
-
-    def test_language_navigation_only(self):
+    def test_bilingual_navigation_and_sources(self):
+        links = []
         for text, target in ((README, "README.en.md"), (README_EN, "README.md")):
-            self.assertEqual(re.findall(r"\[[^\]]+\]\(([^)]+)\)", text), [target])
-            self.assertNotIn("https://github.com/", text)
-            self.assertNotIn("Selected Projects", text)
-            self.assertNotIn("代表项目", text)
+            urls = re.findall(r"\[[^]]+\]\(([^)]+)\)", text)
+            self.assertEqual(urls[0], target)
+            self.assertTrue(all(url.startswith("https://github.com/") for url in urls[1:]))
+            links.append(set(urls[1:]))
+        self.assertSetEqual(*links)
 
-    def test_creed_and_focus(self):
-        self.assertIn("生命会自己寻求出路", README)
-        self.assertIn("Life finds a way", README_EN)
-        self.assertIn("用证据修正判断", README)
-        self.assertIn("revise judgments with evidence", README_EN)
-
-    def test_text_and_emoji_only(self):
+    def test_sections_and_projects(self):
         for text in (README, README_EN):
+            self.assertEqual(re.findall(r"^## (\S+)", text, re.M), ["🔭", "🧵", "💭"])
+            self.assertEqual(re.findall(r"^### \[([^]]+)\]", text, re.M),
+                             ["FCode", "ClaimLedger", "FlowCredit"])
+            self.assertIn("pydantic/pydantic-ai/issues/18340#issuecomment-7777040181", text)
+            self.assertIn("pydantic/pydantic-ai/pull/18478", text)
+            self.assertIn("Life finds a way", text)
             self.assertLessEqual(len(text.encode("utf-8")), 4096)
-            self.assertNotIn("![", text)
-            self.assertNotIn("<img", text)
-            self.assertNotIn("<picture", text)
-            self.assertNotIn(".svg", text)
-            for mark in ("🧠", "🤖", "🧭", "🎯", "🔄", "🔬", "🌱"):
-                self.assertIn(mark, text)
+
+    def test_banner_is_local_and_accessible(self):
+        from xml.etree import ElementTree
+        path = "assets/observatory.svg"
+        for text in (README, README_EN):
+            self.assertEqual(text.count("<img "), 1)
+            self.assertIn(f'src="{path}"', text)
+            self.assertRegex(text, r'alt="Eason[^"]+"')
+        root = ElementTree.parse(ROOT / path).getroot()
+        self.assertTrue(root.tag.endswith("}svg"))
+        self.assertIn("viewBox", root.attrib)
+        for node in root.iter():
+            self.assertNotIn(node.tag.split("}")[-1], {"script", "foreignObject"})
+            for key, value in node.attrib.items():
+                if key.endswith("href"):
+                    self.assertTrue(value.startswith("#"))
 
 
 class TestMoonBoard(unittest.TestCase):

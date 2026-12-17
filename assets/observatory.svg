@@ -1,0 +1,58 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">Eason · Models &amp; Agents — a radio telescope above a mountain lake at dawn</title>
+<defs>
+  <linearGradient id="sky" x2="25%" y2="100%">
+    <stop stop-color="#cce9ea"/><stop offset=".66" stop-color="#fff4d9"/><stop offset="1" stop-color="#fbc8a1"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0%" y2="100%">
+    <stop stop-color="#ffad63"/><stop offset="1" stop-color="#f56c45"/>
+  </linearGradient>
+  <linearGradient id="lake" x2="0%" y2="100%">
+    <stop stop-color="#ffe4b8"/><stop offset="1" stop-color="#8eb9b9"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1200" height="300" rx="20"/></clipPath>
+  <path id="star" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9"/>
+  <path id="fir" d="M0-49L-5-30L-2-32L-8-18L-4-20L-11-5L-2-7V1H2V-7L11-5L4-20L8-18L2-32L5-30Z"/>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0H1200V300H0Z"/>
+<g fill="none" stroke="#fffdf2">
+  <circle cx="754" cy="157" r="103" opacity=".84"/>
+  <circle cx="754" cy="157" r="131" stroke-dasharray="2 6"/>
+  <path d="M452 172Q743-64 1137 24" stroke-width="2"/>
+</g>
+<circle cx="754" cy="157" r="78" fill="url(#sun)"/>
+<g fill="#fff7dc"><path d="M542 143h138l59 3H574Zm224 23h139l-54 4h-60ZM362 203h276l-98 5H394Z"/></g>
+<g fill="#234757">
+  <use xlink:href="#star" x="535" y="69"/><use xlink:href="#star" transform="translate(1100 60) scale(.8)"/>
+  <use xlink:href="#star" transform="translate(409 115) scale(.5)"/>
+  <circle cx="631" cy="64" r="4"/><circle cx="907" cy="12" r="3"/>
+</g>
+<path fill="#a5c2bf" d="M300 260L455 215 510 211 561 184 592 191 637 174 692 198 737 201 793 175 815 182 889 133 920 144 955 124 1078 163 1200 105V300H300Z"/>
+<path fill="#6f999e" d="M320 260L514 209 565 219 658 200 730 223 808 196 832 201 914 161 969 174 1112 101 1147 109 1200 84V300H320Z"/>
+<path fill="#467789" d="M0 238L104 245 189 224 279 242 356 223 427 230 482 217 531 238 584 232 630 237 691 223 752 227 800 221 842 202 917 192 1200 141V300H0Z"/>
+<path fill="url(#lake)" d="M532 240H966L936 300H450Z"/>
+<path fill="#fff1d3" d="M686 244h134l-89 3Zm23 6h86l-58 3Zm-36 9h127l-56 3Zm51 9h86l-44 2Zm-59 10h127l-72 3Zm38 12h103l-47 3Z"/>
+<path fill="#235467" d="M0 217Q125 233 235 254L376 240 480 244 568 249 682 259H527L606 276H0ZM805 252L931 214 1066 182 1200 122V300H801L883 258Z"/>
+<g fill="#123549">
+  <path d="M0 245L98 261 224 255 353 274 449 263 570 279 692 300H0ZM730 300L817 282 889 245 955 231 985 211 1060 208 1103 193 1149 184 1200 153V300Z"/>
+  <g transform="translate(1010 132)">
+    <path d="M-44 85L-9 4H9L42 85H29L0 26-29 85Z"/>
+    <path fill="none" stroke="#123549" stroke-width="4" d="M-30 80L15 46H-15L30 80M0 8V84"/>
+    <g transform="rotate(-32)">
+      <path d="M-85-44Q0 60 85-44Z"/>
+      <path fill="none" stroke="#123549" stroke-width="3" d="M-78-44L0-99 78-44M0-99V-42M-48-44L0-99 48-44"/>
+      <rect x="-7" y="-103" width="14" height="12" rx="3"/>
+      <path fill="none" stroke="#91b8bb" stroke-width="1.6" d="M-60-42Q-21-4 0 6Q21-4 60-42M-30-42L0 6 30-42"/>
+    </g>
+    <circle r="12"/><circle r="5" fill="#ff9959"/>
+  </g>
+  <use xlink:href="#fir" transform="translate(1120 201) scale(1.3)"/><use xlink:href="#fir" x="1096" y="201"/>
+  <use xlink:href="#fir" transform="translate(1160 186) scale(1.9)"/><use xlink:href="#fir" transform="translate(1190 175) scale(1.4)"/>
+  <use xlink:href="#fir" x="935" y="241"/><use xlink:href="#fir" transform="translate(912 246) scale(.7)"/>
+  <use xlink:href="#fir" transform="translate(367 274) scale(.75)"/><use xlink:href="#fir" x="390" y="274"/>
+</g>
+<text x="58" y="132" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="118" letter-spacing="-5" fill="#123549">Eason</text>
+<text x="65" y="182" font-family="Arial, Helvetica, sans-serif" font-size="31" letter-spacing="3" font-weight="bold" fill="#235467">MODELS &amp; AGENTS</text>
+</g>
+</svg>
