@@ -112,31 +112,31 @@
 <rect x="851.2" y="172.9" width="1.4" height="1.4" fill="#f2f2f2" fill-opacity="0.44"/>
 <rect x="936.3" y="221.7" width="1.8" height="1.8" fill="#f2f2f2" fill-opacity="0.45"/>
 <text x="28" y="46" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="17" letter-spacing="2" fill="#f2f2f2">EASON · OBSERVATION LOG</text>
-<text x="28" y="70" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2">2026-08-01 → 2026-12-23 · 13 EVENTS · 8 CLAIMS</text>
+<text x="28" y="70" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2">2026-08-01 → 2026-12-24 · 13 EVENTS · 8 CLAIMS</text>
 <text x="1172" y="46" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="17" fill="#f2f2f2" text-anchor="end">&gt;&gt;&gt; 现在</text>
 <line x1="48" y1="142" x2="150" y2="142" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="2 6"/>
 <text x="48" y="132" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2">此前沉默 22 个月</text>
 <line x1="48" y1="158" x2="928" y2="158" stroke="#b9b9b9" stroke-width="2"/>
-<line x1="237" y1="149" x2="237" y2="167" stroke="#b9b9b9" stroke-width="1.5"/>
-<text x="237" y="185" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">9月</text>
-<line x1="421" y1="149" x2="421" y2="167" stroke="#b9b9b9" stroke-width="1.5"/>
-<text x="421" y="185" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">10月</text>
-<line x1="610" y1="149" x2="610" y2="167" stroke="#b9b9b9" stroke-width="1.5"/>
-<text x="610" y="185" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">11月</text>
+<line x1="236" y1="149" x2="236" y2="167" stroke="#b9b9b9" stroke-width="1.5"/>
+<text x="236" y="185" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">9月</text>
+<line x1="418" y1="149" x2="418" y2="167" stroke="#b9b9b9" stroke-width="1.5"/>
+<text x="418" y="185" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">10月</text>
+<line x1="606" y1="149" x2="606" y2="167" stroke="#b9b9b9" stroke-width="1.5"/>
+<text x="606" y="185" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">11月</text>
 <text x="48" y="185" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2">08-01</text>
-<text x="146" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
-<text x="176" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
-<text x="274" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
-<text x="311" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
-<text x="354" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
-<text x="445" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
-<text x="451" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
-<text x="476" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
-<text x="506" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">❌</text>
-<text x="525" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
-<text x="537" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">❌</text>
-<text x="580" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
-<text x="629" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
+<text x="145" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
+<text x="175" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
+<text x="273" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
+<text x="309" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
+<text x="351" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
+<text x="442" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
+<text x="449" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
+<text x="473" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">⚪</text>
+<text x="503" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">❌</text>
+<text x="521" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
+<text x="534" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">❌</text>
+<text x="576" y="170" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
+<text x="625" y="146" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central">🟡</text>
 <rect x="1032" y="70" width="35" height="5" fill="#f2f2f2"/>
 <rect x="1017" y="75" width="15" height="5" fill="#f2f2f2"/>
 <rect x="1037" y="75" width="15" height="5" fill="#f2f2f2"/>
@@ -234,6 +234,6 @@
 <rect x="1057" y="235" width="15" height="5" fill="#f2f2f2"/>
 <rect x="1077" y="235" width="10" height="5" fill="#f2f2f2"/>
 <rect x="1027" y="240" width="45" height="5" fill="#f2f2f2"/>
-<text x="1050" y="282" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">月龄 14.1 天 · 照度 99%</text>
+<text x="1050" y="282" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2" text-anchor="middle">月龄 15.1 天 · 照度 100%</text>
 <text x="28" y="284" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#c2c2c2">本页唯一的图片 · 月相真实 · Actions 每日重绘</text>
 </svg>
